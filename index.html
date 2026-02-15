@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yanzu downloder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Pinterest Saver</h1>
+    <p class="subtitle">Download Video HD & Gambar dengan mudah</p>
+
+    <div class="input-group">
+        <input type="text" id="urlInput" placeholder="Tempel link Pinterest di sini...">
+    </div>
+
+    <button id="submitBtn">
+        <span id="btnText">Download</span>
+        <div class="loader" id="loader"></div>
+    </button>
+
+    <div id="errorMsg" class="error-msg"></div>
+
+    <div id="result-area">
+        <video id="videoPreview" class="media-preview" controls></video>
+        <img id="imagePreview" class="media-preview">
+        
+        <br>
+        <a id="downloadLink" class="download-btn" href="#" target="_blank" download>
+            Buka/Simpan Media
+        </a>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
